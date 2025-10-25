@@ -1,0 +1,386 @@
+.landing-container {
+    margin-left: 250px;
+    /* sidebar width */
+    background: #0a0d14;
+    min-height: 100vh;
+    color: #fff;
+    padding: 32px 48px;
+    font-family: "Gordita", "Gordita Fallback", Arial, sans-serif;
+}
+
+.landing-main {
+    margin-left: 250px;
+    background: #05080f;
+    min-height: 100vh;
+    color: #fff;
+    padding: 0 48px 32px 48px;
+    /* Remove top padding */
+    font-family: "Gordita", "Gordita Fallback", Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.landing-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 42px;
+    padding-top: 34px;
+    /* Add a small top padding for alignment */
+}
+
+.landing-greeting {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+    background: linear-gradient(135deg, #fff 0%, #bfc8e2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.landing-subtitle {
+    font-size: 1.1rem;
+    color: #bfc8e2;
+    margin-bottom: 0;
+}
+
+.landing-header-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.landing-upgrade-btn,
+.landing-header-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.landing-header-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    margin-right: 8px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.landing-notification {
+    width: 32px;
+    height: 32px;
+    background: #23263a;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.landing-profile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border -radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.landing-profile:focus {
+    outline: none;
+}
+
+.dropdown-arrow {
+    margin-left: 8px;
+    opacity: 0.7;
+    transition: transform 0.2s;
+}
+
+.user-dropdown {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    background: #191c27;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    min-width: 120px;
+    padding: 8px 0;
+    z-index: 10;
+}
+
+.dropdown-item {
+    background: none;
+    border: none;
+    color: #fff;
+    padding: 12px 20px;
+    text-align: left;
+    font-size: 1rem;
+    width: 100%;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+    background: #292d3e;
+}
+
+.landing-stats {
+    display: flex;
+    gap: 54px;
+    margin-bottom: 32px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.landing-stat-card {
+    background: #10131c;
+    border-radius: 16px;
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 180px;
+    min-height: 80px;
+    transition: transform 0.2s ease;
+}
+
+.landing-stat-card:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.landing-stat-icon {
+    font-size: 32px;
+    color: #bfc8e2;
+}
+
+.landing-stat-title {
+    font-size: 1.1rem;
+    color: #bfc8e2;
+}
+
+.landing-stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+
+.landing-section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.landing-recent {
+    margin-top: 32px;
+}
+
+.landing-recent-card {
+    background: #10131c;
+    border-radius: 24px;
+    padding: 48px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 32px;
+    min-height: 220px;
+    justify-content: center;
+}
+
+.landing-recent-icon {
+    font-size: 48px;
+    color: #ff6fff;
+    background: #23263a;
+    border-radius: 16px;
+    padding: 18px;
+}
+
+.landing-recent-content h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.landing-recent-content p {
+    font-size: 1.1rem;
+    color: #bfc8e2;
+    margin-bottom: 18px;
+}
+
+.landing-getstarted-btn {
+    background: #ff6fff;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.landing-streaks-card {
+    background: #10131c;
+    border-radius: 16px;
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 32px;
+}
+
+.landing-streaks-icon {
+    font-size: 32px;
+    color: #ff6fff;
+}
+
+.landing-streaks-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.landing-streaks-desc {
+    font-size: 1rem;
+    color: #bfc8e2;
+}
+
+.landing-auth {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.auth-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.auth-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.auth-signup {
+    background: linear-gradient(135deg, #ff6fff 0%, #7a5cff 100%);
+    border: none;
+    font-weight: 600;
+}
+
+.auth-signup:hover {
+    background: linear-gradient(135deg, #ff83ff 0%, #8c73ff 100%);
+    box-shadow: 0 4px 15px rgba(255, 111, 255, 0.2);
+}
+
+.auth-icon {
+    width: 18px;
+    height: 18px;
+    opacity: 0.9;
+}
+
+.auth-label {
+    line-height: 1;
+    letter-spacing: 0.3px;
+}
+
+/* Optional: Add a subtle animation on click */
+.auth-btn:active {
+    transform: translateY(1px);
+    box-shadow: none;
+}
+
+.user-profile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.user-profile:focus {
+    outline: none;
+}
+
+.dropdown-arrow {
+    margin-left: 8px;
+    opacity: 0.7;
+    transition: transform 0.2s;
+}
+
+.user-dropdown {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    background: #191c27;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    min-width: 120px;
+    padding: 8px 0;
+    z-index: 10;
+}
+
+.dropdown-item {
+    background: none;
+    border: none;
+    color: #fff;
+    padding: 12px 20px;
+    text-align: left;
+    font-size: 1rem;
+    width: 100%;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+    background: #292d3e;
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #ff6fff 0%, #7a5cff 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.user-name {
+    color: #fff;
+    font-weight: 500;
+}
+
+.my-projects-container {
+    padding: 40px;
+    color: #fff;
+}
+
+.projects-section {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.projects-section:hover {
+    transform: translateY(-2px);
+}

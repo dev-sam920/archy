@@ -1,0 +1,74 @@
+@font-face {
+    font-family: "Gordita";
+    src: url("/fonts/Gordita.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+.navbar {
+    background: #05080f;
+    font-family: "Gordita", "Gordita Fallback", Arial, sans-serif;
+    height: 100vh;
+    width: 270px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding-top: 24px;
+    z-index: 100;
+}
+
+.navbar-title {
+    margin-left: 40px;
+    margin-bottom: 40px;
+}
+
+.navbar-list {
+    list-style: none;
+    padding: 0;
+}
+
+.navbar-item {
+    padding: 15px 20px;
+    margin-top: 20px;
+}
+
+.navbar-link {
+    display: flex;
+    align-items: center;
+    color: #bfc8e2;
+    text-decoration: none;
+    font-size: 18px;
+    /* Increased font size */
+    font-weight: 500;
+    padding: 12px 24px;
+    border-radius: 12px;
+    transition: background 0.2s, color 0.2s;
+    margin-bottom: 2px;
+}
+
+.navbar-icon {
+    margin-right: 20px;
+    /* Increased gap between icon and text */
+    font-size: 22px;
+    /* Increased icon size for better balance */
+}
+
+.nav-item {
+    background: none;
+    border: none;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.nav-item:hover {
+    opacity: 0.8;
+}
+
